@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./public/echo-drill.svg" alt="EchoDrill Logo" width="84" height="84" />
-  <h1>EchoDrill</h1>
+  <h1>EnDrill</h1>
   <p>极简深色风格的英语听力精听与错词强化桌面应用</p>
   <p>
     <img src="https://img.shields.io/badge/Electron-35-47848F?logo=electron&logoColor=white" alt="Electron 35" />
