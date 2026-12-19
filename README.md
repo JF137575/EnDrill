@@ -65,8 +65,8 @@
 ### 1. 克隆并安装依赖
 
 ```bash
-git clone https://github.com/JF137575/echo-drill.git
-cd echo-drill
+git clone https://github.com/JF137575/EnDrill.git
+cd EnDrill
 npm install
 ```
 
