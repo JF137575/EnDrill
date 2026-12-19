@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./public/echo-drill.svg" alt="EnDrill Logo" width="84" height="84" />
+  <img src="./public/echo-drill.svg" alt="EchoDrill Logo" width="84" height="84" />
   <h1>EchoDrill</h1>
   <p>极简深色风格的英语听力精听与错词强化桌面应用</p>
   <p>
@@ -15,7 +15,7 @@
 
 ## 简介
 
-**EchoDrill** 是一款基于 Electron + React + TypeScript 构建的桌面端英语听力训练工作室。应用采用无边框深色极简界面，将 **LLM 语义切词与出题**、**在线/本地神经语音合成（TTS）** 以及 **本地错词强化库** 结合在一起，形成「精听标记 → 造句强化 → 实战模考」的完整听力训练闭环。
+**EnDrill** 是一款基于 Electron + React + TypeScript 构建的桌面端英语听力训练工作室。应用采用无边框深色极简界面，将 **LLM 语义切词与出题**、**在线/本地神经语音合成（TTS）** 以及 **本地错词强化库** 结合在一起，形成「精听标记 → 造句强化 → 实战模考」的完整听力训练闭环。
 
 ## 核心功能
 
