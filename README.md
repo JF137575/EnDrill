@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./public/echo-drill.svg" alt="EchoDrill Logo" width="84" height="84" />
+  <img src="./public/echo-drill.svg" alt="EnDrill Logo" width="84" height="84" />
   <h1>EchoDrill</h1>
   <p>极简深色风格的英语听力精听与错词强化桌面应用</p>
   <p>
